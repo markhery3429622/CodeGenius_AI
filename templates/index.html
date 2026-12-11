@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeGenius AI | Cyber Lab</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">&lt;/&gt;</span><div><b>CodeGenius <em>AI</em></b><small>CODE • LEARN • SECURE</small></div></div>
+    <div class="search">⌕ &nbsp; Search tools, languages and help...</div>
+    <div class="profile"><span class="online-dot"></span> SYSTEM ONLINE</div>
+  </header>
+
+  <aside class="sidebar">
+    <div class="nav-title">WORKSPACE</div>
+    <a class="active" href="#dashboard">▦ &nbsp; Dashboard</a>
+    <a href="#editor">⌘ &nbsp; Code Assistant</a>
+    <a href="#editor">⚒ &nbsp; Debug & Fix</a>
+    <a href="#assistant">◈ &nbsp; Code Explainer</a>
+    <div class="nav-title">CYBER LAB</div>
+    <a href="#cyber">⬡ &nbsp; Ethical Hacking</a>
+    <a href="#cyber">⌁ &nbsp; Security Learning</a>
+    <a href="#cyber">◉ &nbsp; Password Checker</a>
+    <a href="#cyber">⌖ &nbsp; Safe Scan Concepts</a>
+    <div class="nav-title">SYSTEM</div>
+    <a href="#assistant">✦ &nbsp; AI Assistant</a>
+    <a href="#about">ⓘ &nbsp; About Project</a>
+    <div class="sidebar-note"><b>DEFEND • LEARN • BUILD</b><p>Practice cybersecurity responsibly. Test only systems you own or are authorized to assess.</p></div>
+  </aside>
+
+  <main id="dashboard" class="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">YOUR INTELLIGENT DEVELOPMENT WORKSPACE</div>
+        <h1>CODEGENIUS <span>AI</span></h1>
+        <h2>Programming meets cybersecurity.</h2>
+        <p>Write code, understand errors, learn secure development and explore ethical hacking concepts — all in one workspace.</p>
+        <a class="primary-btn" href="#editor">OPEN CODE LAB &nbsp; →</a>
+      </div>
+      <div class="hero-art"><div class="orbit">◎</div><div class="shield">⬡</div><div class="binary">0101<br>1010<br>0011<br>1100</div></div>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><span>01</span><b>Code Assistant</b><small>Write and understand code</small></div>
+      <div class="stat"><span>02</span><b>Bug Detection</b><small>Find Python syntax issues</small></div>
+      <div class="stat"><span>03</span><b>Cyber Learning</b><small>Practice security safely</small></div>
+      <div class="stat"><span>04</span><b>AI Workspace</b><small>Assistant integration-ready</small></div>
+    </section>
+
+    <section class="section-heading"><div><div class="eyebrow">DEVELOPMENT ENVIRONMENT</div><h2>Programming Languages</h2></div><span class="tag">3 LANGUAGES</span></section>
+    <section class="language-grid">
+      <button class="language selected" data-lang="Python"><b class="py">Py</b><span>Python<small>Syntax check available</small></span></button>
+      <button class="language" data-lang="Java"><b class="java">J</b><span>Java<small>Analyzer planned</small></span></button>
+      <button class="language" data-lang="JavaScript"><b class="js">JS</b><span>JavaScript<small>Analyzer planned</small></span></button>
+    </section>
+
+    <section id="editor" class="work-grid">
+      <div class="panel editor-panel">
+        <div class="panel-head"><div><span class="live-dot"></span><b>CODE EDITOR</b></div><span id="language-label">PYTHON</span></div>
+        <textarea id="code" spellcheck="false"># Welcome to CodeGenius AI
+name = "Developer"
+print("Hello", name)
+
+</textarea>
+        <div class="editor-actions">
+          <button id="check-btn" class="primary-btn">CHECK FOR BUGS</button>
+          <button id="clear-btn" class="secondary-btn">CLEAR</button>
+        </div>
+        <div id="result" class="result"><span class="result-icon">›</span> Ready. Select Python and check your code for syntax errors.</div>
+      </div>
+      <div id="assistant" class="panel assistant-panel">
+        <div class="panel-head"><b>✦ AI ASSISTANT</b><span class="status">● READY</span></div>
+        <div class="assistant-body"><div class="bot-icon">AI</div><div class="message"><b>Welcome to CodeGenius AI.</b><p>Ask me about programming, debugging, secure coding or cybersecurity concepts.</p></div></div>
+        <div class="chat-row"><input id="question" placeholder="Ask a programming question..."><button id="ask-btn">➤</button></div>
+        <div id="reply" class="reply">Assistant connection is not configured yet.</div>
+      </div>
+    </section>
+
+    <section id="cyber" class="cyber-panel">
+      <div class="section-heading"><div><div class="eyebrow">LEARN RESPONSIBLY</div><h2>Ethical Hacking & Security</h2></div><span class="tag green">EDUCATIONAL LAB</span></div>
+      <div class="cyber-grid">
+        <div class="cyber-card"><b>⬡ &nbsp; Security Fundamentals</b><p>Learn authentication, encryption, network basics and common security risks.</p></div>
+        <div class="cyber-card"><b>◈ &nbsp; Password Safety</b><p>Understand password strength and safer account practices.</p></div>
+        <div class="cyber-card"><b>⌖ &nbsp; Vulnerability Concepts</b><p>Study common vulnerabilities using safe, intentionally vulnerable examples.</p></div>
+      </div>
+      <p class="disclaimer">Use security knowledge only for learning and authorized testing. This starter version does not scan external systems.</p>
+    </section>
+    <footer id="about">CODEGENIUS AI <span> • Student Gen AI Project • Built for responsible learning</span></footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
